@@ -9,17 +9,11 @@
 
 <br>
 
-- 🌱 Actualmente cursando el 5to trimestre de la etapa lectiva en SENA (ficha 3170247), con etapa productiva proyectada para enero de 2027
-
 - 💻 Trabajando en **Super Gelatto (GELATTO 2.0)**, una aplicación web full-stack de heladería artesanal: React + Vite + Tailwind CSS + Framer Motion (frontend), Node.js/Express (backend) y Supabase/PostgreSQL (base de datos)
 
 - 🐍 Construyendo proyectos en Python como un sistema de gestión de biblioteca y un sistema de facturación con persistencia en SQLite
 
-- 📚 Preparándome para evaluaciones de JavaScript en SENA: Node.js, módulo `readline`, igualdad estricta, recursividad, `const`/`let` y estructuras de control
-
 - 🛠️ IDE principal: **Antigravity**, con apoyo de Google Stitch para diseño de UI
-
-- 🎮 Fan de Free Fire y Minecraft
 
 - 📫 Cómo contactarme: **muneracristian63@gmail.com**
 
@@ -29,7 +23,7 @@
 
 <h3 align="left">Proyecto destacado:</h3>
 <p align="left">
-🍦 <a href="https://github.com/cristian-0023/SUPER-GELATTO" target="_blank"><b>SUPER-GELATTO</b></a> — App web de heladería artesanal con sistema de puntos (SuperPoints), chatbot GelBot (Make.com + OpenAI), configurador 3D de helados (Three.js/React Three Fiber), métodos de pago colombianos (Nequi, Bancolombia, PSE) y panel multi-rol (Jefe/Admin/Vendedor/Usuario). Desarrollado en equipo junto a Jaider Funes, Breidis Tabares y Miguel Villa.
+🍦 <a href="https://super-gelatto.vercel.app" target="_blank"><b>SUPER-GELATTO</b></a> — App web de heladería artesanal con sistema de puntos (SuperPoints), chatbot GelBot (Make.com + OpenAI), configurador 3D de helados (Three.js/React Three Fiber), métodos de pago colombianos (Nequi, Bancolombia, PSE) y panel multi-rol (Jefe/Admin/Vendedor/Usuario). Desarrollado en equipo junto a Jaider Funes, Breidis Tabares y Miguel Villa.
 </p>
 
 <br>
