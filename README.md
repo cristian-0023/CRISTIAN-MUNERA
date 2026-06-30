@@ -9,6 +9,8 @@
 
 <br>
 
+<p><img align="right" width="350" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/Assets/Coding.gif" alt="cristian-0023" /></p>
+
 - 💻 Trabajando en **Super Gelatto (GELATTO 2.0)**, una aplicación web full-stack de heladería artesanal: React + Vite + Tailwind CSS + Framer Motion (frontend), Node.js/Express (backend) y Supabase/PostgreSQL (base de datos)
 
 - 🐍 Construyendo proyectos en Python como un sistema de gestión de biblioteca y un sistema de facturación con persistencia en SQLite
